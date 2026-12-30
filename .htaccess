@@ -1,0 +1,6 @@
+Options -Indexes
+RedirectMatch 404 /\.git
+
+<FilesMatch "^\.(env|gitignore|htaccess)$">
+    Require all denied
+</FilesMatch>

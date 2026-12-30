@@ -1,0 +1,17 @@
+# Credenciales y configuracion local
+config/conexion.php
+.env
+
+# Respaldos SQL con datos reales (solo permitir estructura y datos demo)
+*.sql
+!database/schema.sql
+!database/seed_demo.sql
+
+# Archivos temporales, comprimidos y logs
+generar_hash.php
+versiones.php
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+probar_insert.php
